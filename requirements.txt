@@ -1,4 +1,5 @@
 bs4
+soupsieve>=4.0
 openai
 requests
 ebooklib
